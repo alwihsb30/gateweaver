@@ -6,18 +6,6 @@ GateWeaver AR menyatukan dua pengalaman praktikum gerbang logika dalam satu mesi
 
 ---
 
-## Pratinjau Visual (`v8.5.0`)
-
-> *Letakkan tangkapan layar aplikasi di folder `docs/screenshots/` agar tabel pratinjau berikut tampil di halaman GitHub.*
-
-| Layar Judul & Pemilih Mode | Meja Kerja 3D Mode Udara | Panduan Gestur & Pose Summon |
-| :---: | :---: | :---: |
-| ![Title Overlay](docs/screenshots/01_title.png) | ![AirWeaving Stage](docs/screenshots/02_airweaving_stage.png) | ![Gesture Guide](docs/screenshots/03_gesture_guide.png) |
-
-| Verifikasi Lulus `4/4` | Mode Kartu Fisik (Vuforia AR) |
-| :---: | :---: |
-| ![Level Complete](docs/screenshots/04_level_complete.png) | ![Vuforia Card Mode](docs/screenshots/05_vuforia_card_mode.png) |
-
 ---
 
 ## 1. Deskripsi Proyek & Pemetaan Kurikulum Merdeka
